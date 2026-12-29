@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Friends Restaurant</title>
+    <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Friends Restaurant</div>
+        <nav>
+            <a href="home.html"><i class="fa-solid fa-house"></i>
+                الصفحة الرئيسية
+
+            </a>
+            <a href="menu.html"><i class="fa-solid fa-utensils"></i>
+                قائمة المأكولات
+
+            </a>
+            <a href="order.html" ><i class="fa-solid fa-cart-shopping"></i>
+                اطلب الان
+            </a>
+            <a href="contact.html"  class="active"><i class="fa-solid fa-phone"></i>
+                تواصل معنا
+
+            </a>
+        </nav>
+    </header>
+    <form action="contact" method="POST">
+        <div class="container" style="flex">
+            <h1> تواصل معنا </h1>
+            <input type="text" name="name" placeholder="الاسم" required>
+            <input type="email" name="email" placeholder="البريد الالكتروني" required>
+            <textarea name="message" placeholder="الرسال" required></textarea>
+            <button type="submit">ارسال</button>
+        </div>
+    </form>
+</body>
+</html>

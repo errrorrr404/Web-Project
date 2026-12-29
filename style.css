@@ -1,0 +1,152 @@
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+ }
+ header{
+    background: #1b1b1b;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 50px;
+    border-bottom: 3px solid orange;
+    direction: rtl;
+ }
+ .logo{
+    color: orange;
+    font-size: 28px;
+    font-weight: bold;
+ }
+ nav a{
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+    transition: .3s;
+
+ }
+ nav a:hover{
+    color: rgb(164, 62, 62);
+ }
+ .active{
+     background: orange;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 10px;
+ }
+
+ /*body{*/
+    /*background-image: url(خلفية\ الطعم.jpeg);*/
+    /*background-size: cover;*/
+    /*background-repeat: no-repeat;*/
+    /*background-position: center;*/
+    /*background-attachment: fixed;*/
+/*}*/
+#welcome{
+    text-align: center;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-style: oblique;
+    color: black;
+}
+#q{
+margin-left: 100px;
+font-size: xx-large;
+font-style: oblique;
+color: white;
+}
+#w{
+    font-size: x-large;
+    font-style: oblique;
+    font-variant: inherit;
+    margin-left: 30px;
+    color: black;
+}
+#e{
+    font-size: xx-large;
+    text-align: center;
+}
+.adress{
+text-align: center ;
+font-size: 70px;
+font-weight: bold;
+
+}
+.o{
+    text-align: center;
+    font-size: 28px;
+
+}
+nav i{
+    margin-left: 8px;
+}
+.menu-page{
+    padding: 50px;
+}
+.menu-title{
+    text-align: center;
+}
+.menu-title h1{
+    font-size: 45px;
+}
+.menu-title span{
+    color: orange;
+}
+.menu-title p{
+    font-size: 22px;
+}
+.categories{
+    text-align: center;
+    margin: 30px;
+}
+.categories button{
+    background: orange;
+    border: none;
+    padding: 12px 30px;
+    margin: 10px;
+    border-radius: 25px;
+    font-size: 18px;
+}
+.section-title{
+    text-align: center;
+    color: orange;
+    font-size: 35px;
+    margin: 40px;
+}
+.food-container{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+
+}
+.food-card{
+    width: 260px;
+    background: #1b1b1b;
+    border: 2px solid orange;
+    border-radius: 15px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 20px;
+}
+.food-card img{
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+
+}
+.food-card h3{
+    font-size: 25px;
+    color: black;
+}
+.food-card p{
+    color: orange;
+    font-size: 22px;
+    font-weight: bolder;
+}
+.food-card button{
+    background: orange;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    font-weight: bold;
+}
