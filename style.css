@@ -1,152 +1,1375 @@
- *{
+/*==============================
+        Google Font
+===============================*/
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+/*==============================
+        Reset
+===============================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Cairo",sans-serif;
+    scroll-behavior:smooth;
+}
+
+body {
     margin: 0;
     padding: 0;
-    box-sizing: border-box;
- }
- header{
-    background: #1b1b1b;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 15px 50px;
-    border-bottom: 3px solid orange;
-    direction: rtl;
- }
- .logo{
-    color: orange;
-    font-size: 28px;
-    font-weight: bold;
- }
- nav a{
-    color: white;
-    text-decoration: none;
-    margin: 0 15px;
-    font-size: 20px;
-    transition: .3s;
+    font-family: "Cairo", sans-serif;
 
- }
- nav a:hover{
-    color: rgb(164, 62, 62);
- }
- .active{
-     background: orange;
-    color: black;
-    padding: 10px 20px;
-    border-radius: 10px;
- }
+    background-image: linear-gradient(
+        rgba(0, 0, 0, 0.55),
+        rgba(0, 0, 0, 0.55)
+    ),
+    url("خلفية جديدة.png");
 
- /*body{*/
-    /*background-image: url(خلفية\ الطعم.jpeg);*/
-    /*background-size: cover;*/
-    /*background-repeat: no-repeat;*/
-    /*background-position: center;*/
-    /*background-attachment: fixed;*/
-/*}*/
-#welcome{
-    text-align: center;
-    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
-    font-style: oblique;
-    color: black;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    min-height: 100vh;
+
+    color: #fff;
+    overflow-x: hidden;
+    line-height: 1.7;
 }
-#q{
-margin-left: 100px;
-font-size: xx-large;
-font-style: oblique;
-color: white;
+
+/*==============================
+        Scroll Bar
+===============================*/
+
+::-webkit-scrollbar{
+    width:10px;
 }
-#w{
-    font-size: x-large;
-    font-style: oblique;
-    font-variant: inherit;
-    margin-left: 30px;
-    color: black;
+
+::-webkit-scrollbar-track{
+    background:#111;
 }
-#e{
-    font-size: xx-large;
-    text-align: center;
+
+::-webkit-scrollbar-thumb{
+    background:orange;
+    border-radius:20px;
 }
-.adress{
-text-align: center ;
-font-size: 70px;
-font-weight: bold;
+
+/*==============================
+        Header
+===============================*/
+
+header{
+
+    position:fixed;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:18px 70px;
+
+    background:#111;
+
+    border-bottom:3px solid orange;
+
+    z-index:1000;
 
 }
-.o{
-    text-align: center;
-    font-size: 28px;
+
+.logo{
+
+    color:orange;
+
+    font-size:30px;
+
+    font-weight:bold;
+
+    letter-spacing:1px;
 
 }
-nav i{
-    margin-left: 8px;
+
+nav{
+
+    display:flex;
+
+    gap:15px;
+
 }
+
+nav a{
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:10px 18px;
+
+    border-radius:10px;
+
+    transition:.4s;
+
+    font-size:18px;
+
+}
+
+nav a i{
+
+    margin-left:8px;
+
+}
+
+nav a:hover{
+
+    background:orange;
+
+    color:black;
+
+}
+
+.active{
+
+    background:orange;
+
+    color:black;
+
+}
+
+/*==============================
+        Hero
+===============================*/
+
+.hero{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:120px 80px 70px;
+
+    gap:50px;
+
+}
+
+.hero-text{
+
+    flex:1;
+
+}
+
+.hero-text h1{
+
+    font-size:55px;
+
+    margin-bottom:20px;
+
+}
+
+.hero-text span{
+
+    color:orange;
+
+}
+
+.hero-text p{
+
+    font-size:22px;
+
+    color:#ddd;
+
+    margin-bottom:35px;
+
+    max-width:650px;
+
+}
+
+.hero-buttons{
+
+    display:flex;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+}
+
+.hero-buttons a,
+
+.btn{
+
+    display:inline-block;
+
+    background:orange;
+
+    color:black;
+
+    text-decoration:none;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.4s;
+
+}
+
+.hero-buttons a:hover,
+
+.btn:hover{
+
+    transform:translateY(-6px);
+
+    box-shadow:0 0 20px orange;
+
+}
+
+.hero-image{
+
+    flex:1;
+
+    text-align:center;
+
+}
+
+.hero-image img{
+
+    width:90%;
+
+    max-width:500px;
+
+    animation:float 4s ease-in-out infinite;
+
+}
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-18px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+/*==================================
+            WHY US
+==================================*/
+
+.why-us{
+
+    padding:80px 8%;
+
+    text-align:center;
+
+}
+
+.why-us h2{
+
+    font-size:40px;
+
+    color:orange;
+
+    margin-bottom:50px;
+
+}
+
+.why-container{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+}
+
+.box{
+
+    background:#1b1b1b;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    transition:.4s;
+
+    border:2px solid transparent;
+}
+
+.box:hover{
+
+    transform:translateY(-10px);
+
+    border-color:orange;
+
+    box-shadow:0 0 20px rgba(255,165,0,.4);
+
+}
+
+.box i{
+
+    font-size:50px;
+
+    color:orange;
+
+    margin-bottom:20px;
+
+}
+
+.box h3{
+
+    font-size:28px;
+
+    margin-bottom:15px;
+
+}
+
+.box p{
+
+    color:#ccc;
+
+    line-height:1.8;
+
+}
+
+
+/*==================================
+            MENU TITLE
+==================================*/
+
 .menu-page{
-    padding: 50px;
+
+    padding:130px 8% 70px;
+
 }
+
 .menu-title{
-    text-align: center;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
 }
+
 .menu-title h1{
-    font-size: 45px;
+
+    font-size:50px;
+
 }
+
 .menu-title span{
-    color: orange;
+
+    color:orange;
+
 }
+
 .menu-title p{
-    font-size: 22px;
+
+    color:#ccc;
+
+    margin-top:10px;
+
+    font-size:20px;
+
 }
+
+
+/*==================================
+            CATEGORIES
+==================================*/
+
 .categories{
-    text-align: center;
-    margin: 30px;
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+    flex-wrap:wrap;
+
+    margin-bottom:40px;
+
 }
+
+.categories a{
+
+    text-decoration:none;
+
+}
+
 .categories button{
-    background: orange;
-    border: none;
-    padding: 12px 30px;
-    margin: 10px;
-    border-radius: 25px;
-    font-size: 18px;
+
+    background:orange;
+
+    color:black;
+
+    border:none;
+
+    padding:14px 28px;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+    font-weight:bold;
+
 }
+
+.categories button:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 18px orange;
+
+}
+
+
+/*==================================
+            SECTION TITLE
+==================================*/
+
 .section-title{
-    text-align: center;
-    color: orange;
-    font-size: 35px;
-    margin: 40px;
+
+    color:orange;
+
+    margin:40px 0 25px;
+    
+    font-size:35px;
+
 }
+
+
+/*==================================
+            FOOD CARDS
+==================================*/
+
 .food-container{
-    display: flex;
-    justify-content: center;
-    gap: 25px;
-    flex-wrap: wrap;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:30px;
+
+    margin-bottom:60px;
 
 }
-.food-card{
-    width: 260px;
-    background: #1b1b1b;
-    border: 2px solid orange;
-    border-radius: 15px;
-    overflow: hidden;
-    text-align: center;
-    padding-bottom: 20px;
-}
-.food-card img{
-    width: 100%;
-    height: 170px;
-    object-fit: cover;
+
+.food-card,
+.card{
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    transition:.4s;
+
+    text-align:center;
+
+    padding-bottom:20px;
 
 }
-.food-card h3{
-    font-size: 25px;
-    color: black;
+
+.food-card:hover,
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 20px rgba(255,165,0,.5);
+
 }
-.food-card p{
-    color: orange;
-    font-size: 22px;
-    font-weight: bolder;
+
+.food-card img,
+.card img{
+
+    width:100%;
+
+    height:220px;
+
+    object-fit:cover;
+
 }
-.food-card button{
-    background: orange;
-    border: none;
-    padding: 12px 25px;
-    border-radius: 15px;
-    font-weight: bold;
+
+.food-card h3,
+.card h3{
+
+    margin:20px 0 10px;
+
+    font-size:26px;
+
+}
+
+.food-card p,
+.card span{
+
+    color:orange;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.food-card button,
+.card button{
+
+    margin-top:18px;
+
+    background:orange;
+
+    color:black;
+
+    border:none;
+
+    padding:12px 28px;
+
+    border-radius:30px;
+
+    cursor:pointer;
+
+    font-size:17px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.food-card button:hover,
+.card button:hover{
+
+    background:white;
+
+    transform:scale(1.05);
+
+}
+/*==================================
+            ORDER SECTION
+==================================*/
+
+.order-section{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:40px;
+
+    padding:80px 8%;
+
+    flex-wrap:wrap;
+
+}
+
+/*==================================
+            CART
+==================================*/
+
+.cart{
+
+    flex:1;
+
+    min-width:350px;
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 0 15px rgba(255,165,0,.2);
+
+}
+
+.cart h2{
+
+    color:orange;
+
+    margin-bottom:25px;
+
+    font-size:32px;
+
+    text-align:center;
+
+}
+
+.cart-item{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    background:#222;
+
+    border-radius:15px;
+
+    padding:15px;
+
+    margin-bottom:18px;
+
+}
+
+.cart-item h3{
+
+    font-size:22px;
+
+    margin-bottom:6px;
+
+}
+
+.cart-item p{
+
+    color:orange;
+
+    font-size:18px;
+
+}
+
+.quantity{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:12px;
+
+}
+
+.quantity button{
+
+    width:38px;
+
+    height:38px;
+
+    border:none;
+
+    border-radius:50%;
+
+    background:orange;
+
+    color:#111;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.quantity button:hover{
+
+    transform:scale(1.1);
+
+    background:white;
+
+}
+
+.quantity span{
+
+    font-size:22px;
+
+    font-weight:bold;
+
+}
+
+.cart-item button:last-child{
+
+    background:#ff3b30;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 14px;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.cart-item button:last-child:hover{
+
+    background:#ff0000;
+
+}
+
+.total{
+
+    margin-top:25px;
+
+    padding-top:20px;
+
+    border-top:2px solid orange;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    font-size:24px;
+
+    font-weight:bold;
+
+}
+
+#total-price{
+
+    color:orange;
+
+}
+
+/*==================================
+        CUSTOMER INFO
+==================================*/
+
+.customer-info{
+
+    flex:1;
+
+    min-width:350px;
+
+    background:#1b1b1b;
+
+    border-radius:20px;
+
+    padding:30px;
+
+    box-shadow:0 0 15px rgba(255,165,0,.2);
+
+}
+
+.customer-info h2{
+
+    color:orange;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:32px;
+
+}
+
+.customer-info input,
+
+.customer-info textarea{
+
+    width:100%;
+
+    margin-bottom:18px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:#2b2b2b;
+
+    color:white;
+
+    font-size:18px;
+
+    outline:none;
+
+}
+
+.customer-info textarea{
+
+    resize:none;
+
+    height:130px;
+
+}
+
+.customer-info input:focus,
+
+.customer-info textarea:focus{
+
+    border:2px solid orange;
+
+}
+
+.customer-info button{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:12px;
+
+    background:orange;
+
+    color:black;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.customer-info button:hover{
+
+    background:white;
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 15px orange;
+
+}
+/*==================================
+            CONTACT
+==================================*/
+
+.contact{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:flex-start;
+
+    gap:50px;
+
+    padding:130px 8% 80px;
+
+    flex-wrap:wrap;
+
+}
+
+.contact-info,
+.contact-form{
+
+    flex:1;
+
+    min-width:350px;
+
+}
+
+.contact-info h1{
+
+    font-size:50px;
+
+    color:orange;
+
+    margin-bottom:20px;
+
+}
+
+.contact-info p{
+
+    color:#ccc;
+
+    font-size:18px;
+
+    line-height:1.8;
+
+    margin-bottom:35px;
+
+}
+
+.info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:20px;
+
+}
+
+.info-box{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:20px;
+
+    background:#1b1b1b;
+
+    padding:20px;
+
+    border-radius:15px;
+
+    transition:.3s;
+
+}
+
+.info-box:hover{
+
+    transform:translateX(-10px);
+
+    box-shadow:0 0 15px rgba(255,165,0,.4);
+
+}
+
+.info-box i{
+
+    font-size:28px;
+
+    color:orange;
+
+}
+
+.info-box h3{
+
+    margin-bottom:5px;
+
+}
+
+.info-box span{
+
+    color:#ccc;
+
+}
+
+.contact-form{
+
+    background:#1b1b1b;
+
+    padding:30px;
+
+    border-radius:20px;
+
+}
+
+.contact-form h2{
+
+    text-align:center;
+
+    color:orange;
+
+    margin-bottom:25px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    width:100%;
+
+    margin-bottom:18px;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#2b2b2b;
+
+    color:white;
+
+    outline:none;
+
+    font-size:17px;
+
+}
+
+.contact-form textarea{
+
+    resize:none;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border:2px solid orange;
+
+}
+
+.contact-form button{
+
+    width:100%;
+
+    border:none;
+
+    padding:15px;
+
+    background:orange;
+
+    color:black;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    transition:.3s;
+
+}
+
+.contact-form button:hover{
+
+    background:white;
+
+    transform:translateY(-4px);
+
+}
+
+/*==================================
+        RESERVATION
+==================================*/
+
+.reservation{
+
+    text-align:center;
+
+    padding:80px 20px;
+
+}
+
+.reservation h2{
+
+    color:orange;
+
+    font-size:40px;
+
+    margin-bottom:20px;
+
+}
+
+.reservation p{
+
+    color:#ccc;
+
+    margin-bottom:30px;
+
+}
+
+.reservation a{
+
+    display:inline-block;
+
+    text-decoration:none;
+
+    background:orange;
+
+    color:black;
+
+    padding:15px 35px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.reservation a:hover{
+
+    transform:scale(1.08);
+
+    box-shadow:0 0 15px orange;
+
+}
+
+/*==================================
+            SOCIAL
+==================================*/
+
+.social{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+}
+
+.social h2{
+
+    color:orange;
+
+    margin-bottom:30px;
+
+    font-size:35px;
+
+}
+
+.social-icons{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:20px;
+
+}
+
+.social-icons a{
+
+    width:60px;
+
+    height:60px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#1b1b1b;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:50%;
+
+    font-size:24px;
+
+    transition:.3s;
+
+}
+
+.social-icons a:hover{
+
+    background:orange;
+
+    color:black;
+
+    transform:translateY(-8px);
+
+}
+
+/*==================================
+            FOOTER
+==================================*/
+
+footer{
+
+    text-align:center;
+
+    background:#000;
+
+    padding:25px;
+
+    border-top:3px solid orange;
+
+}
+
+footer h3{
+
+    color:orange;
+
+    margin-bottom:10px;
+
+}
+
+footer p{
+
+    color:#ccc;
+
+}
+
+/*==================================
+        RESPONSIVE
+==================================*/
+
+@media(max-width:992px){
+
+header{
+
+    flex-direction:column;
+
+    gap:20px;
+
+    padding:20px;
+
+}
+
+nav{
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+.hero{
+
+    flex-direction:column-reverse;
+
+    text-align:center;
+
+}
+
+.hero-text p{
+
+    margin:auto;
+
+    margin-bottom:30px;
+
+}
+
+.hero-buttons{
+
+    justify-content:center;
+
+}
+
+.order-section,
+.contact{
+
+    flex-direction:column;
+
+}
+
+.cart,
+.customer-info,
+.contact-info,
+.contact-form{
+
+    width:100%;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.hero-text h1{
+
+    font-size:38px;
+
+}
+
+.menu-title h1{
+
+    font-size:38px;
+
+}
+
+.section-title{
+
+    font-size:28px;
+
+}
+
+.food-container{
+
+    grid-template-columns:1fr;
+
+}
+
+.logo{
+
+    font-size:24px;
+
+}
+
+nav a{
+
+    font-size:16px;
+
+    padding:8px 12px;
+
+}
+
+}
+
+@media(max-width:500px){
+
+.hero{
+
+    padding:120px 20px 50px;
+
+}
+
+.menu-page,
+.contact,
+.order-section{
+
+    padding:120px 20px 50px;
+
+}
+
+.hero-text h1{
+
+    font-size:32px;
+
+}
+
+.hero-text p{
+
+    font-size:18px;
+
+}
+
+.btn,
+.hero-buttons a{
+
+    width:100%;
+
+    text-align:center;
+
+}
+
+.categories{
+
+    flex-direction:column;
+
+}
+
+.categories button{
+
+    width:100%;
+
+}
+
 }

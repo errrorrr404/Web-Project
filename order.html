@@ -1,34 +1,220 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Friends Restaurant</title>
+
+    <title>اطلب الآن | Friends Restaurant</title>
+
     <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
+
 <body>
+
+    <!-- Header -->
+
     <header>
-        <div class="logo">Friends Restaurant</div>
+
+        <div class="logo">
+            Friends Restaurant
+        </div>
+
         <nav>
-            <a href="home.html"><i class="fa-solid fa-house"></i>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
                 الصفحة الرئيسية
-
             </a>
-            <a href="menu.html"><i class="fa-solid fa-utensils"></i>
+
+            <a href="menu.html">
+                <i class="fa-solid fa-utensils"></i>
                 قائمة المأكولات
+            </a>
 
+            <a href="order.html" class="active">
+                <i class="fa-solid fa-cart-shopping"></i>
+                اطلب الآن
             </a>
-            <a href="order.html"  class="active" ><i class="fa-solid fa-cart-shopping"></i>
-                اطلب الان
-            </a>
-            <a href="contact.html"><i class="fa-solid fa-phone"></i>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-phone"></i>
                 تواصل معنا
-
             </a>
+
         </nav>
+
     </header>
-    <h1 class="adress">اطلب اوردر</h1>
-    <p class="o">اختار وجبتك المفضلة واطلبها الان</p>
+
+    <!-- Hero -->
+
+    <section class="hero">
+
+        <div class="hero-text">
+
+            <h1>اطلب الآن</h1>
+
+            <p>
+                استمتع بأفضل المشويات والحلويات الطازجة.
+                اطلب وجبتك المفضلة وسيتم تجهيزها في أسرع وقت.
+            </p>
+
+            <a href="#foods" class="btn">
+                ابدأ الطلب
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img src="استيك.png" alt="Steak">
+
+        </div>
+
+    </section>
+
+    <!-- عنوان -->
+
+    <section class="title">
+
+        <h2 id="foods">
+            🍽 قائمة المأكولات
+        </h2>
+
+    </section>
+
+    <!-- الأقسام -->
+
+    <div class="categories">
+
+        <button>مشويات</button>
+
+        <button>حلويات</button>
+
+        <button>مشروبات</button>
+
+    </div>
+
+    <!-- Cards -->
+
+    <section class="food-container">
+
+        <div class="card">
+
+            <img src="كباب.jpeg">
+
+            <h3>كباب مشوي</h3>
+
+            <span>220 جنيه</span>
+
+            <button>
+                <i class="fa-solid fa-cart-plus"></i>
+                أضف للسلة
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="كفتة.jpeg">
+
+            <h3>كفتة مشوية</h3>
+
+            <span>190 جنيه</span>
+
+            <button>
+                <i class="fa-solid fa-cart-plus"></i>
+                أضف للسلة
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="فراخ مشوية.jpeg">
+
+            <h3>فراخ مشوية</h3>
+
+            <span>180 جنيه</span>
+
+            <button>
+                <i class="fa-solid fa-cart-plus"></i>
+                أضف للسلة
+            </button>
+
+        </div>
+
+        <div class="card">
+
+            <img src="شيش.jpeg">
+
+            <h3>شيش طاووق</h3>
+
+            <span>200 جنيه</span>
+
+            <button>
+                <i class="fa-solid fa-cart-plus"></i>
+                أضف للسلة
+            </button>
+
+        </div>
+
+    </section>
+    
+
+    <section class="order-section">
+
+    <div class="cart">
+
+        <h2>
+            <i class="fa-solid fa-cart-shopping"></i>
+            سلة الطلب
+        </h2>
+
+        <div id="cart-items"></div>
+
+        <div class="total">
+
+            الإجمالي :
+
+            <span id="total-price">
+                0 جنيه
+            </span>
+
+        </div>
+
+    </div>
+
+    <div class="customer-info">
+
+        <h2>بيانات العميل</h2>
+
+        <input type="text" placeholder="الاسم بالكامل">
+
+        <input type="text" placeholder="رقم الهاتف">
+
+        <input type="text" placeholder="العنوان">
+
+        <textarea placeholder="ملاحظات إضافية"></textarea>
+
+        <button id="confirm-order">
+
+            <i class="fa-solid fa-check"></i>
+
+            تأكيد الطلب
+
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<script src="order.js"></script>
 </body>
+
 </html>

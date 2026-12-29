@@ -1,154 +1,425 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Friends Restaurant</title>
+    <title>Friends Restaurant | Menu</title>
+
     <link rel="stylesheet" href="style.css">
-        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 </head>
+
 <body>
+
     <header>
-        <div class="logo">Friends Restaurant</div>
+
+        <div class="logo">
+            Friends Restaurant
+        </div>
+
         <nav>
-            <a href="home.html"><i class="fa-solid fa-house"></i>
+
+            <a href="index.html">
+                <i class="fa-solid fa-house"></i>
                 الصفحة الرئيسية
-
             </a>
-            <a href="menu.html"  class="active"><i class="fa-solid fa-utensils"></i>
+
+            <a href="menu.html" class="active">
+                <i class="fa-solid fa-utensils"></i>
                 قائمة المأكولات
+            </a>
 
+            <a href="order.html">
+                <i class="fa-solid fa-cart-shopping"></i>
+                اطلب الآن
             </a>
-            <a href="order.html" ><i class="fa-solid fa-cart-shopping"></i>
-                اطلب الان
-            </a>
-            <a href="contact.html"><i class="fa-solid fa-phone"></i>
+
+            <a href="contact.html">
+                <i class="fa-solid fa-phone"></i>
                 تواصل معنا
-
             </a>
+
         </nav>
+
     </header>
+
     <section class="menu-page">
+
         <div class="menu-title">
+
             <h1>
-                قائمة  <span>المأكولات</span>
+                قائمة <span>المأكولات</span>
             </h1>
-            <p>اشهى المشويات والحلويات بأفضل جودة</p>
+
+            <p>
+                اختر وجبتك المفضلة واستمتع بأفضل الأطباق الطازجة.
+            </p>
+
         </div>
+
         <div class="categories">
-            <button>
-                <a href="menu.html href="#mshwy">المشويات</a>
-            </button>
-            <button>
-                الحلويات
-            </button>
+
+            <a href="#grill">
+                <button>
+                    <i class="fa-solid fa-drumstick-bite"></i>
+                    المشويات
+                </button>
+            </a>
+
+            <a href="#dessert">
+                <button>
+                    <i class="fa-solid fa-cake-candles"></i>
+                    الحلويات
+                </button>
+            </a>
+
+            <a href="#drinks">
+                <button>
+                    <i class="fa-solid fa-glass-water"></i>
+                    المشروبات
+                </button>
+            </a>
+
         </div>
-        <h2 class="section-title" id="mshwy">
-            المشويات
+
+        <h2 class="section-title" id="grill">
+            🔥 المشويات
         </h2>
+
         <div class="food-container">
+
             <div class="food-card">
-                <img src="كباب.jpeg" alt="صورة">
-                <h3>
-                    كباب
-                </h3>
-                <p>
-                    180جنية
-                </p>
-                <button>
-                    اضف إلى السلة
+
+                <img src="كباب.jpeg">
+
+                <h3>كباب مشوي</h3>
+
+                <p>180 جنيه</p>
+
+                <button class="add-cart"
+                data-name="كباب مشوي"
+                data-price="180">
+                 أضف إلى السلة
                 </button>
+
             </div>
+
             <div class="food-card">
-                <img src="كفتة.jpeg" alt="صورة">
-                <h3>
-                   كفتة
-                </h3>
-                <p>
-                    140جنية
-                </p>
-                <button>
-                    اضف إلى السلة
+
+                <img src="كفتة.jpeg">
+
+                <h3>كفتة مشوية</h3>
+
+                <p>140 جنيه</p>
+
+                <button class="add-cart"
+                data-name="كفتة مشوية"
+                data-price="140">
+                أضف إلى السلة
                 </button>
+
             </div>
+
             <div class="food-card">
-                <img src="شيش.jpeg" alt="صورة">
-                <h3>
-                  شيش طاووق
-                </h3>
-                <p>
-                    150جنية
-                </p>
-                <button>
-                    اضف إلى السلة
+
+                <img src="شيش.jpeg">
+
+                <h3>شيش طاووق</h3>
+
+                <p>150 جنيه</p>
+
+                <button class="add-cart"
+                     data-name="شيش طاووق"
+                    data-price="150">
+                     أضف إلى السلة
                 </button>
+
             </div>
+
             <div class="food-card">
-                <img src="فراخ مشوية.jpeg" alt="صورة">
-                <h3>
-                  فراخ مشوية
-                </h3>
-                <p>
-                    120جنية
-                </p>
-                <button>
-                    اضف إلى السلة
-                </button>
+
+                <img src="فراخ مشوية.jpeg">
+
+                <h3>فراخ مشوية</h3>
+
+                <p>120 جنيه</p>
+
+                <button class="add-cart"
+        data-name="فراخ مشوية"
+        data-price="120">
+    أضف إلى السلة
+</button>
+
             </div>
+
+            <div class="food-card">
+
+                <img src="ريش.png">
+
+                <h3>ريش مشوية</h3>
+
+                <p>240 جنيه</p>
+
+                <button class="add-cart"
+        data-name="ريش مشوية"
+        data-price="240">
+    أضف إلى السلة
+</button>
+
+            </div>
+
+            <div class="food-card">
+
+                <img src="استيك.png">
+
+                <h3>ستيك لحم</h3>
+
+                <p>280 جنيه</p>
+
+                <button class="add-cart"
+        data-name="ستيك لحم"
+        data-price="280">
+    أضف إلى السلة
+</button>
+
+            </div>
+
+            <div class="food-card">
+
+                <img src="برجر.png">
+
+                <h3>برجر لحم</h3>
+
+                <p>170 جنيه</p>
+
+                <button class="add-cart"
+        data-name="برجر لحم"
+        data-price="170">
+    أضف إلى السلة
+</button>
+
+            </div>
+
+            <div class="food-card">
+
+                <img src="سجق.png">
+
+                <h3>سجق مشوي</h3>
+
+                <p>150 جنيه</p>
+
+               <button class="add-cart"
+        data-name="سجق مشوي"
+        data-price="150">
+    أضف إلى السلة
+</button>
+
+            </div>
+
         </div>
-        <h2 class="section-title">
-            الحلويات
+        </div>
+                <!-- ================= الحلويات ================= -->
+
+        <h2 class="section-title" id="dessert">
+            🍰 الحلويات
         </h2>
+
         <div class="food-container">
+
             <div class="food-card">
-                <img src="ايس كريم.jpeg" alt="صورة">
-                <h3>
-                   ايس كريم
-                </h3>
-                <p>
-                    50جنية
-                </p>
-                <button>
-                    اضف إلى السلة
-                </button>
+                <img src="ايس كريم.jpeg" alt="">
+                <h3>آيس كريم</h3>
+                <p>50 جنيه</p>
+                <button class="add-cart"
+        data-name="آيس كريم"
+        data-price="50">
+    أضف إلى السلة
+</button>
             </div>
+
             <div class="food-card">
-                <img src="بقلاوة.jpeg" alt="صورة">
-                <h3>
-                  بقلاوة
-                </h3>
-                <p>
-                    100جنية
-                </p>
-                <button>
-                    اضف إلى السلة
-                </button>
+                <img src="بقلاوة.jpeg" alt="">
+                <h3>بقلاوة</h3>
+                <p>100 جنيه</p>
+                <button class="add-cart"
+        data-name="بقلاوة"
+        data-price="100">
+    أضف إلى السلة
+</button>
             </div>
+
             <div class="food-card">
-                <img src="كنافة.jpeg" alt="صورة">
-                <h3>
-                  كنافة
-                </h3>
-                <p>
-                    90جنية
-                </p>
-                <button>
-                    اضف إلى السلة
-                </button>
+                <img src="كنافة.jpeg" alt="">
+                <h3>كنافة</h3>
+                <p>90 جنيه</p>
+                <button class="add-cart"
+        data-name="كنافة"
+        data-price="90">
+    أضف إلى السلة
+</button>
             </div>
+
             <div class="food-card">
-                <img src="كيك شوكلاتة.jpeg" alt="صورة">
-                <h3>
-                 كيك شوكلاتة
-                </h3>
-                <p>
-                    80جنية
-                </p>
-                <button>
-                    اضف إلى السلة
-                </button>
+                <img src="كيك شوكلاتة.jpeg" alt="">
+                <h3>كيك شوكولاتة</h3>
+                <p>80 جنيه</p>
+                <button class="add-cart"
+        data-name="كيك شوكولاتة"
+        data-price="80">
+    أضف إلى السلة
+</button>
             </div>
+
+            <div class="food-card">
+                <img src="اتشيز كيك.png" alt="">
+                <h3>تشيز كيك</h3>
+                <p>95 جنيه</p>
+                <button class="add-cart"
+        data-name="تشيز كيك"
+        data-price="95">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="دوناتpng.png" alt="">
+                <h3>دونات</h3>
+                <p>70 جنيه</p>
+                <button class="add-cart"
+        data-name="دونات"
+        data-price="70">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="وافل.png" alt="">
+                <h3>وافل</h3>
+                <p>85 جنيه</p>
+                <button class="add-cart"
+        data-name="وافل"
+        data-price="850">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="براونيز.png" alt="">
+                <h3>براونيز</h3>
+                <p>90 جنيه</p>
+                <button class="add-cart"
+        data-name="براونيز"
+        data-price="90">
+    أضف إلى السلة
+</button>
+            </div>
+
         </div>
+
+
+        <!-- ================= المشروبات ================= -->
+
+        <h2 class="section-title" id="drinks">
+            🥤 العصائر والمشروبات
+        </h2>
+
+        <div class="food-container">
+
+            <div class="food-card">
+                <img src="عصير برتقال.png" alt="">
+                <h3>عصير برتقال</h3>
+                <p>45 جنيه</p>
+                <button class="add-cart"
+        data-name="عصير برتقال"
+        data-price="45">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="عصير مانجو.png" alt="">
+                <h3>عصير مانجو</h3>
+                <p>60 جنيه</p>
+                <button class="add-cart"
+        data-name="عصير مانجو"
+        data-price="60">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="عصير فراولة.png" alt="">
+                <h3>عصير فراولة</h3>
+                <p>55 جنيه</p>
+                <button class="add-cart"
+        data-name="عصير فراولة"
+        data-price="55">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="عصير ليمون.png" alt="">
+                <h3>ليمون بالنعناع</h3>
+                <p>45 جنيه</p>
+                <button class="add-cart"
+        data-name="ليمون بالنعناع"
+        data-price="45">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="عصير جوافة.png" alt="">
+                <h3>عصير جوافة</h3>
+                <p>50 جنيه</p>
+                <button class="add-cart"
+        data-name="عصير جوافة"
+        data-price="50">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="بيبسي.png" alt="">
+                <h3>بيبسي</h3>
+                <p>25 جنيه</p>
+                <button class="add-cart"
+        data-name="بيبسي"
+        data-price="25">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="كوكاكولا.png" alt="">
+                <h3>كوكاكولا</h3>
+                <p>25 جنيه</p>
+               <button class="add-cart"
+        data-name="كوكاكولا"
+        data-price="25">
+    أضف إلى السلة
+</button>
+            </div>
+
+            <div class="food-card">
+                <img src="كابتشينو.png" alt="">
+                <h3>كابتشينو</h3>
+                <p>55 جنيه</p>
+                <button class="add-cart"
+        data-name="كابتشينو"
+        data-price="55">
+    أضف إلى السلة
+</button>
+            </div>
+
+        </div>
+
     </section>
+<script src="menu.js"></script>
 </body>
+
 </html>
