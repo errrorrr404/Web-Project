@@ -24,7 +24,7 @@ body {
         rgba(0, 0, 0, 0.55),
         rgba(0, 0, 0, 0.55)
     ),
-    url("خلفية جديدة.png");
+    url("media/background.png");
 
     background-size: cover;
     background-position: center;

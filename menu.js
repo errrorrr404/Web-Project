@@ -29,6 +29,8 @@ buttons.forEach(button => {
 
         localStorage.setItem("cart", JSON.stringify(cart));
 
+        document.dispatchEvent(new Event("cart:updated"));
+
         alert(name + " تمت إضافته إلى السلة ✅");
 
     });

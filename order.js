@@ -132,4 +132,12 @@ confirmBtn.addEventListener("click", () => {
 
 });
 
+document.addEventListener("cart:updated", () => {
+
+    cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+    displayCart();
+
+});
+
 displayCart();

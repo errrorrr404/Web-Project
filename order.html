@@ -70,7 +70,7 @@
 
         <div class="hero-image">
 
-            <img src="استيك.png" alt="Steak">
+            <img src="media/steak.png" alt="Steak">
 
         </div>
 
@@ -90,7 +90,7 @@
 
     <div class="categories">
 
-        <button>مشويات</button>
+        <button><a href="menu.html#dessert"></a>مشويات</button>
 
         <button>حلويات</button>
 
@@ -104,13 +104,15 @@
 
         <div class="card">
 
-            <img src="كباب.jpeg">
+            <img src="media/kebab.jpeg">
 
             <h3>كباب مشوي</h3>
 
-            <span>220 جنيه</span>
+            <span>180 جنيه</span>
 
-            <button>
+            <button type="button" class="add-cart"
+                data-name="كباب مشوي"
+                data-price="180">
                 <i class="fa-solid fa-cart-plus"></i>
                 أضف للسلة
             </button>
@@ -119,13 +121,15 @@
 
         <div class="card">
 
-            <img src="كفتة.jpeg">
+            <img src="media/kofta.jpeg">
 
             <h3>كفتة مشوية</h3>
 
-            <span>190 جنيه</span>
+            <span>140 جنيه</span>
 
-            <button>
+            <button type="button" class="add-cart"
+                data-name="كفتة مشوية"
+                data-price="140">
                 <i class="fa-solid fa-cart-plus"></i>
                 أضف للسلة
             </button>
@@ -134,13 +138,15 @@
 
         <div class="card">
 
-            <img src="فراخ مشوية.jpeg">
+            <img src="media/grilled-chicken.jpeg">
 
             <h3>فراخ مشوية</h3>
 
-            <span>180 جنيه</span>
+            <span>120 جنيه</span>
 
-            <button>
+            <button type="button" class="add-cart"
+                data-name="فراخ مشوية"
+                data-price="120">
                 <i class="fa-solid fa-cart-plus"></i>
                 أضف للسلة
             </button>
@@ -149,13 +155,15 @@
 
         <div class="card">
 
-            <img src="شيش.jpeg">
+            <img src="media/shish-tawook.jpeg">
 
             <h3>شيش طاووق</h3>
 
-            <span>200 جنيه</span>
+            <span>150 جنيه</span>
 
-            <button>
+            <button type="button" class="add-cart"
+                data-name="شيش طاووق"
+                data-price="150">
                 <i class="fa-solid fa-cart-plus"></i>
                 أضف للسلة
             </button>
@@ -163,7 +171,7 @@
         </div>
 
     </section>
-    
+
 
     <section class="order-section">
 
@@ -213,7 +221,7 @@
 </section>
 
 
-
+<script src="menu.js"></script>
 <script src="order.js"></script>
 </body>
 
